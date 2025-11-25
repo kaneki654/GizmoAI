@@ -1,0 +1,76 @@
+{
+  "timestamp": "2025-11-25T03:19:11.715295",
+  "session_info": {
+    "user_name": "Kaneki",
+    "session_count": 25,
+    "conversation_count": 0,
+    "is_returning_user": true,
+    "relationship_level": 9
+  },
+  "user_input": "hello",
+  "gizmo_response": "processing...",
+  "emotional_state": {
+    "current_mood": "happy",
+    "mood_states": {
+      "happy": 0.30350929499409335,
+      "sad": 0.0997431796861865,
+      "curious": 0.2010399237881508,
+      "annoyed": 0.10993516037960889,
+      "clingy": 0.2895837690894345,
+      "bored": 0.09142029119851541
+    },
+    "personality": "childlike",
+    "mood_change": null
+  },
+  "memory_state": {
+    "short_term_memory_count": 0,
+    "recent_conversations": [],
+    "personal_details": {},
+    "memory_summary": ""
+  },
+  "learning_state": {
+    "total_conversations": 5,
+    "patterns_recognized": 39,
+    "topics_learned": 2,
+    "conversation_patterns_count": 39,
+    "user_preferences_count": 1,
+    "knowledge_topics_count": 0
+  },
+  "bible_state": {
+    "autonomous_reading_active": true,
+    "calling_user": false,
+    "user_answered": false,
+    "memorized_verses_count": 0,
+    "bible_reading_active": false,
+    "favorite_verses_count": 0,
+    "learned_stories_count": 0
+  },
+  "free_will_state": {
+    "books_read_count": 0,
+    "knowledge_base_count": 0,
+    "emotional_memory_count": 0,
+    "personal_reflections_count": 0,
+    "conversation_triggers": {
+      "bored": 0,
+      "lonely": 0,
+      "excited": 0,
+      "curious": 0,
+      "sorry": 0,
+      "grateful": 0,
+      "proud": 0,
+      "concerned": 0,
+      "thoughtful": 0,
+      "playful": 0
+    },
+    "last_activity_time": 1764011951.715285,
+    "idle_time": 0.0026443004608154297
+  },
+  "system_state": {
+    "model_loaded": true,
+    "tts_available": true,
+    "stt_available": false,
+    "python_version": "3.11.2 (main, Apr 28 2025, 14:11:48) [GCC 12.2.0]",
+    "platform": "linux"
+  },
+  "errors_detected": []
+}

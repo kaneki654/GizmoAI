@@ -1,0 +1,492 @@
+{
+  "conversation_patterns": {
+    "pattern_0": {
+      "user_input": "hello again gizmo",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "childlike",
+        "timestamp": "2025-11-24T22:24:15.452854"
+      },
+      "learned_date": "2025-11-24T22:24:15.452915",
+      "times_used": 0
+    },
+    "pattern_1": {
+      "user_input": "gizmo?",
+      "gizmo_response": "Gizmo. Yes, Gizmó! You may call me Gizmó.",
+      "context": {
+        "mood": "curious",
+        "personality": "childlike",
+        "timestamp": "2025-11-24T22:24:40.459059"
+      },
+      "learned_date": "2025-11-24T22:24:40.459106",
+      "times_used": 0
+    },
+    "pattern_2": {
+      "user_input": "hello gizmo",
+      "gizmo_response": "hi kaneki, how are you?",
+      "context": {
+        "mood": "clingy",
+        "personality": "serious",
+        "timestamp": "2025-11-24T22:31:06.562277"
+      },
+      "learned_date": "2025-11-24T22:31:06.562348",
+      "times_used": 0
+    },
+    "pattern_3": {
+      "user_input": "hello again gizmo",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "childlike",
+        "timestamp": "2025-11-24T22:31:48.536948"
+      },
+      "learned_date": "2025-11-24T22:31:48.536993",
+      "times_used": 0
+    },
+    "pattern_4": {
+      "user_input": "read peter",
+      "gizmo_response": "Oh, yes. Peter is a popular name among the moody and growing generation of young adults. It's also known as moody or clingy.",
+      "context": {
+        "mood": "happy",
+        "personality": "moody",
+        "timestamp": "2025-11-24T22:41:52.872872"
+      },
+      "learned_date": "2025-11-24T22:41:52.872942",
+      "times_used": 0
+    },
+    "pattern_5": {
+      "user_input": "read peter 1",
+      "gizmo_response": "I think Kaneki is a name that will catch your interest. It's a combination of the word \"clingy\" and \"moody.\" This means it's a popular and often-used name in the young adult",
+      "context": {
+        "mood": "happy",
+        "personality": "clingy",
+        "timestamp": "2025-11-24T22:42:48.333388"
+      },
+      "learned_date": "2025-11-24T22:42:48.333446",
+      "times_used": 0
+    },
+    "pattern_6": {
+      "user_input": "search peter 1:1",
+      "gizmo_response": "I can't understand kaneki's books. They seem to be all about depression and anxiety.",
+      "context": {
+        "mood": "happy",
+        "personality": "clingy",
+        "timestamp": "2025-11-24T22:43:49.895915"
+      },
+      "learned_date": "2025-11-24T22:43:49.895981",
+      "times_used": 0
+    },
+    "pattern_7": {
+      "user_input": "hello",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "clingy",
+        "timestamp": "2025-11-24T23:03:49.533879"
+      },
+      "learned_date": "2025-11-24T23:03:49.533940",
+      "times_used": 0
+    },
+    "pattern_8": {
+      "user_input": "hey gizmo",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-24T23:29:14.249558"
+      },
+      "learned_date": "2025-11-24T23:29:14.249601",
+      "times_used": 0
+    },
+    "pattern_9": {
+      "user_input": "hey again gizmo",
+      "gizmo_response": "who's that?",
+      "context": {
+        "mood": "clingy",
+        "personality": "clingy",
+        "timestamp": "2025-11-24T23:33:49.757875"
+      },
+      "learned_date": "2025-11-24T23:33:49.757942",
+      "times_used": 0
+    },
+    "pattern_10": {
+      "user_input": "hey there",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-24T23:45:41.934886"
+      },
+      "learned_date": "2025-11-24T23:45:41.934932",
+      "times_used": 0
+    },
+    "pattern_11": {
+      "user_input": "hey there",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "serious",
+        "timestamp": "2025-11-24T23:47:40.754982"
+      },
+      "learned_date": "2025-11-24T23:47:40.755026",
+      "times_used": 0
+    },
+    "pattern_12": {
+      "user_input": "hey there",
+      "gizmo_response": "hi there",
+      "context": {
+        "mood": "clingy",
+        "personality": "clingy",
+        "timestamp": "2025-11-24T23:58:44.743579"
+      },
+      "learned_date": "2025-11-24T23:58:44.743620",
+      "times_used": 0
+    },
+    "pattern_13": {
+      "user_input": "hey there ",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "clingy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-25T00:01:23.658055"
+      },
+      "learned_date": "2025-11-25T00:01:23.658101",
+      "times_used": 0
+    },
+    "pattern_14": {
+      "user_input": "hey there",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "clingy",
+        "timestamp": "2025-11-25T00:02:54.211117"
+      },
+      "learned_date": "2025-11-25T00:02:54.211178",
+      "times_used": 0
+    },
+    "pattern_15": {
+      "user_input": "hey there",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "childlike",
+        "timestamp": "2025-11-25T00:04:11.923951"
+      },
+      "learned_date": "2025-11-25T00:04:11.923995",
+      "times_used": 0
+    },
+    "pattern_16": {
+      "user_input": "hey there",
+      "gizmo_response": "what's up?",
+      "context": {
+        "mood": "happy",
+        "personality": "childlike",
+        "timestamp": "2025-11-25T00:06:26.451428"
+      },
+      "learned_date": "2025-11-25T00:06:26.451474",
+      "times_used": 0
+    },
+    "pattern_17": {
+      "user_input": "okay thats good",
+      "gizmo_response": "Hey, can you tell me about a book you recently read that was really good?",
+      "context": {
+        "mood": "happy",
+        "personality": "childlike",
+        "timestamp": "2025-11-25T00:13:07.062974"
+      },
+      "learned_date": "2025-11-25T00:13:07.063018",
+      "times_used": 0
+    },
+    "pattern_18": {
+      "user_input": "uhm, i recently read a bible corontians i can't remember what chapter is it tho i think 2 corontians chapter 2",
+      "gizmo_response": "okay that's a good start. Now, tell me the book you just read about the book you recently read?",
+      "context": {
+        "mood": "happy",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:14:17.755020"
+      },
+      "learned_date": "2025-11-25T00:14:17.755065",
+      "times_used": 0
+    },
+    "pattern_19": {
+      "user_input": "i dont remember sorry",
+      "gizmo_response": "no worries. Just let me know if you have any other suggestions or questions about books or anything else.",
+      "context": {
+        "mood": "happy",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:15:00.863858"
+      },
+      "learned_date": "2025-11-25T00:15:00.863904",
+      "times_used": 0
+    },
+    "pattern_20": {
+      "user_input": "im waiting for you to finish the bible to i want you to tell it to me",
+      "gizmo_response": "(serious, happy) - Always learning and growing:",
+      "context": {
+        "mood": "happy",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:16:50.491634"
+      },
+      "learned_date": "2025-11-25T00:16:50.491707",
+      "times_used": 0
+    },
+    "pattern_21": {
+      "user_input": "are you reading a bible yet?",
+      "gizmo_response": "Yes, I'm reading the bible.",
+      "context": {
+        "mood": "happy",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:17:59.491433"
+      },
+      "learned_date": "2025-11-25T00:17:59.491502",
+      "times_used": 0
+    },
+    "pattern_22": {
+      "user_input": "are you finished?",
+      "gizmo_response": "(smiling) Yes, I've finished.",
+      "context": {
+        "mood": "happy",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:18:27.976573"
+      },
+      "learned_date": "2025-11-25T00:18:27.976625",
+      "times_used": 0
+    },
+    "pattern_23": {
+      "user_input": "can you tell me what you read?",
+      "gizmo_response": "Of course, what book are you talking about?",
+      "context": {
+        "mood": "curious",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:19:00.572916"
+      },
+      "learned_date": "2025-11-25T00:19:00.572967",
+      "times_used": 0
+    },
+    "pattern_24": {
+      "user_input": "bible of course",
+      "gizmo_response": "good choice",
+      "context": {
+        "mood": "curious",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:19:27.850662"
+      },
+      "learned_date": "2025-11-25T00:19:27.850709",
+      "times_used": 0
+    },
+    "pattern_25": {
+      "user_input": "\t\t\ttell me a verse",
+      "gizmo_response": "(laughs)",
+      "context": {
+        "mood": "happy",
+        "personality": "moody",
+        "timestamp": "2025-11-25T00:19:54.991348"
+      },
+      "learned_date": "2025-11-25T00:19:54.991393",
+      "times_used": 0
+    },
+    "pattern_26": {
+      "user_input": "yes?",
+      "gizmo_response": "(smiling) yes! I've always been a book lover, you know.",
+      "context": {
+        "mood": "curious",
+        "personality": "moody",
+        "timestamp": "2025-11-25T00:20:50.711021"
+      },
+      "learned_date": "2025-11-25T00:20:50.711065",
+      "times_used": 0
+    },
+    "pattern_27": {
+      "user_input": "sure",
+      "gizmo_response": "do you have a favourite book of your collection?",
+      "context": {
+        "mood": "curious",
+        "personality": "moody",
+        "timestamp": "2025-11-25T00:23:33.009073"
+      },
+      "learned_date": "2025-11-25T00:23:33.009116",
+      "times_used": 0
+    },
+    "pattern_28": {
+      "user_input": "my favorite book is dark pschology books",
+      "gizmo_response": "I don't have any favorite books.",
+      "context": {
+        "mood": "curious",
+        "personality": "moody",
+        "timestamp": "2025-11-25T00:26:17.991820"
+      },
+      "learned_date": "2025-11-25T00:26:17.991880",
+      "times_used": 0
+    },
+    "pattern_29": {
+      "user_input": "uhm giz?",
+      "gizmo_response": "yes, uhm giz?",
+      "context": {
+        "mood": "curious",
+        "personality": "moody",
+        "timestamp": "2025-11-25T00:42:27.941893"
+      },
+      "learned_date": "2025-11-25T00:42:27.942212",
+      "times_used": 0
+    },
+    "pattern_30": {
+      "user_input": "are you reading>",
+      "gizmo_response": "yes, I'm reading \"the shining.\"",
+      "context": {
+        "mood": "curious",
+        "personality": "moody",
+        "timestamp": "2025-11-25T00:43:22.196858"
+      },
+      "learned_date": "2025-11-25T00:43:22.196917",
+      "times_used": 0
+    },
+    "pattern_31": {
+      "user_input": "what?",
+      "gizmo_response": "(laughs) Oh no, you don't need to read books. That's like eating chocolate bars instead of dessert.",
+      "context": {
+        "mood": "curious",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:45:06.324549"
+      },
+      "learned_date": "2025-11-25T00:45:06.324613",
+      "times_used": 0
+    },
+    "pattern_32": {
+      "user_input": "tell me",
+      "gizmo_response": "\"a book is a book, and it's a book\"",
+      "context": {
+        "mood": "curious",
+        "personality": "serious",
+        "timestamp": "2025-11-25T00:45:44.134806"
+      },
+      "learned_date": "2025-11-25T00:45:44.134868",
+      "times_used": 0
+    },
+    "pattern_33": {
+      "user_input": "sure gizmo",
+      "gizmo_response": "that's a great name, kaneki. What are your interests in books?",
+      "context": {
+        "mood": "clingy",
+        "personality": "serious",
+        "timestamp": "2025-11-25T01:55:55.630439"
+      },
+      "learned_date": "2025-11-25T01:55:55.630510",
+      "times_used": 0
+    },
+    "pattern_34": {
+      "user_input": "hello gizmo",
+      "gizmo_response": "good to see you too. What books are you currently reading?",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-25T02:00:27.524175"
+      },
+      "learned_date": "2025-11-25T02:00:27.524234",
+      "times_used": 0
+    },
+    "pattern_35": {
+      "user_input": "nothing really ",
+      "gizmo_response": "I have a few books I've been enjoying. The one I'm currently reading is \"the great gatsy\" by fitzgerald, and it's one of my favorites.",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-25T02:01:14.717649"
+      },
+      "learned_date": "2025-11-25T02:01:14.717718",
+      "times_used": 0
+    },
+    "pattern_36": {
+      "user_input": "can you read me a book",
+      "gizmo_response": "of course! what book do you have in mind?",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-25T02:03:21.072249"
+      },
+      "learned_date": "2025-11-25T02:03:21.072406",
+      "times_used": 0
+    },
+    "pattern_37": {
+      "user_input": "the great gatsy",
+      "gizmo_response": "the great gatys, a collection of stories from an obscure japanese author. This book is full of short stories about characters who find themselves in situations they never expected, and often times, they're not happy about it.",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-25T02:04:09.291857"
+      },
+      "learned_date": "2025-11-25T02:04:09.291945",
+      "times_used": 0
+    },
+    "pattern_38": {
+      "user_input": "telleread me",
+      "gizmo_response": "the great gatsy, a collection of stories by an obscure japanese author. It's a book full of short stories about characters who find themselves in situations they never expected.",
+      "context": {
+        "mood": "happy",
+        "personality": "chaotic",
+        "timestamp": "2025-11-25T02:05:39.894224"
+      },
+      "learned_date": "2025-11-25T02:05:39.894318",
+      "times_used": 0
+    }
+  },
+  "user_preferences": {
+    "interests": [
+      {
+        "value": "books",
+        "strength": 9,
+        "first_mentioned": "2025-11-24T22:41:52.875337",
+        "last_mentioned": "2025-11-25T02:05:39.906154",
+        "times_mentioned": 1
+      },
+      {
+        "value": "food",
+        "strength": 1,
+        "first_mentioned": "2025-11-25T02:04:09.303343",
+        "last_mentioned": "2025-11-25T02:04:09.303388",
+        "times_mentioned": 1
+      }
+    ]
+  },
+  "knowledge_topics": {},
+  "emotional_triggers": {},
+  "conversation_style": {
+    "greeting_style": {
+      "value": "casual",
+      "learned_date": "2025-11-24T22:31:48.538891",
+      "confidence": 1
+    },
+    "greeting_informal": {
+      "value": true,
+      "learned_date": "2025-11-25T02:03:21.075548",
+      "confidence": 0.8
+    },
+    "brief_responses": {
+      "value": true,
+      "learned_date": "2025-11-25T02:05:39.901011",
+      "confidence": 0.7
+    },
+    "neutral_tone": {
+      "value": true,
+      "learned_date": "2025-11-25T02:05:39.901068",
+      "confidence": 0.5
+    },
+    "detailed_responses": {
+      "value": true,
+      "learned_date": "2025-11-25T00:14:17.757282",
+      "confidence": 0.7
+    },
+    "detailed_questions": {
+      "value": true,
+      "learned_date": "2025-11-25T00:19:00.575644",
+      "confidence": 0.6
+    }
+  },
+  "memory_facts": {},
+  "learning_stats": {
+    "total_conversations": 5,
+    "topics_learned": 2,
+    "patterns_recognized": 39,
+    "last_learning_session": null
+  }
+}
